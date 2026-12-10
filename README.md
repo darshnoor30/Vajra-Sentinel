@@ -9,6 +9,8 @@ Vajra Sentinel turns Suricata EVE telemetry into explainable detections, correla
 
 > Built by **Darshnoor Kaur** as a SOC / Network Security engineering portfolio project. Defensive use only on systems you own or are authorized to monitor.
 
+**Supply-chain example:** [How Vajra Sentinel inherits `pydantic-core` through Pydantic](docs/dependency-review.md).
+
 ## Why this project is different
 
 Most portfolio IDS projects stop at a packet table, use a model trained on features unavailable at runtime, or report synthetic accuracy as if it were production evidence. Vajra Sentinel is designed around the questions a security lead will ask:
